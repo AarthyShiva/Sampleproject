@@ -1,80 +1,42 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
     font-family: Arial, sans-serif;
     background: #f4f4f4;
     display: flex;
     justify-content: center;
-    padding: 20px;
+    margin-top: 50px;
 }
 
 .container {
-    width: 100%;
-    max-width: 500px;
+    width: 400px;
     background: white;
     padding: 20px;
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
-h1 {
+h2 {
     text-align: center;
-    margin-bottom: 20px;
 }
 
-.input-section {
+.input-group {
     display: flex;
     gap: 10px;
-    margin-bottom: 20px;
 }
 
-.input-section input {
+input {
     flex: 1;
     padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
 }
 
-.input-section button {
-    padding: 10px 15px;
-    background: #007bff;
-    color: white;
-    border: none;
-    border-radius: 6px;
+button {
+    padding: 10px;
     cursor: pointer;
-}
-
-.input-section button:hover {
-    background: #0056b3;
-}
-
-.filters {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 15px;
-}
-
-.filters button {
-    flex: 1;
-    margin: 0 5px;
-    padding: 8px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    background: #ddd;
-}
-
-.filters button.active {
-    background: #007bff;
-    color: white;
 }
 
 ul {
     list-style: none;
+    padding: 0;
+    margin-top: 20px;
 }
 
 li {
@@ -82,41 +44,21 @@ li {
     justify-content: space-between;
     align-items: center;
     padding: 10px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #ddd;
 }
 
-li.completed span {
+.completed {
     text-decoration: line-through;
     color: gray;
 }
 
-.task-left {
+.filters {
+    margin-top: 15px;
     display: flex;
-    align-items: center;
-    gap: 10px;
+    justify-content: space-between;
 }
 
-.delete-btn {
-    background: red;
-    color: white;
-    border: none;
-    padding: 5px 8px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.delete-btn:hover {
-    background: darkred;
-}
-
-/* Responsive */
-@media (max-width: 500px) {
-    .input-section {
-        flex-direction: column;
-    }
-
-    .filters {
-        flex-direction: column;
-        gap: 5px;
-    }
+.filters button {
+    flex: 1;
+    margin: 2px;
 }
